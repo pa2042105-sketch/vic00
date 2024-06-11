@@ -9,4 +9,3 @@ console.log(ehMaior);
 const x = 10 , y = 8 ;
 const ehMaior = y > x; 
 console.log(ehMaior);
-
