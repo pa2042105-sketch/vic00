@@ -11,6 +11,6 @@ for (let numeros of original){// pecorrendo uma arrays
     const restoDaDivisão = numeros % 2;  //esse
     if (restoDaDivisão === 0){// e esse informando que a sobra de uma divisão e igual a 0 e que ele e par
         arraysNova.push(numeros); // puchando para a ultima posição da nova variavel os numeros pares
-    }
+    
 } 
-console.log(arraysNova) // imprimindo na tela os numeros da nova arrays
+console.log(arraysNova) // imprimindo na tela os numeros

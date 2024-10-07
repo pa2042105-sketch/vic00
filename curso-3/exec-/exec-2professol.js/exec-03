@@ -1,0 +1,11 @@
+const usuario = {
+    nome:'lucas',
+    idade:15,
+    profissao:programador,
+    corPreferida : verde
+}
+
+const {nome, idade,profissao,corPreferida} = usuario // desestruturando as variavel
+
+console.log(`ola.. eu sou${nome} e tenho ${idade} anos de idade, sou ${profissao} minha cor preferida e ${verde}`) 
+//para naoprecisar colocar usuario.idade se eu desestruturar so presiso colocar idade
