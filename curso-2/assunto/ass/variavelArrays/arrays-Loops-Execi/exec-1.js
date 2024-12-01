@@ -1,6 +1,6 @@
 // promoçao de um supermecado a cada 5 intens levado o item de menor valor saira grates 
 
-const promoçao = [20,30,40,]
+const promoçao = [20,30,40,5]
 
 let menor = promoçao[0];
 let soma = 0;
@@ -15,7 +15,7 @@ if(x < menor){
 
 
 
-    if( promoçao.length  >= 4){
+    if( promoçao.length  >= 5){
     console.log(soma - menor)
 }else{
     console.log(soma)

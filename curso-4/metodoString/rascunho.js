@@ -1,0 +1,1 @@
+`${telx.slice(0,1)}`  `${telx.slice(1,2)}`  `${telx.slice(2,3)}`  `${telx.slice(4,5)}`  `${telx.slice(5,6)}`  `${telx.slice(6,7)}`  `${telx.slice(7,8)}` 

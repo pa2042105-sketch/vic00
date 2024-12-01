@@ -1,10 +1,7 @@
-let numero = 3;
-
-
-while(numero < 500){
-    console.log(numero)
-        numero += 3
-    
-}
-
-console.log(numero)
+totalDeItem:function(){
+    let totalDeItem = 0;
+for (let x = 0; x < this.produtos.length;x++){
+    totalDeItem += this.produtos[x].qtd
+    return totalDeItem
+}     
+console.log(`total de item ${totalDeItem}`)
