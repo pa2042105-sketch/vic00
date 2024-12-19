@@ -1,0 +1,19 @@
+{
+  "name": "exec3",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "nodemonn": "nodemon ./src/index"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^4.21.2",
+    "json": "^11.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

@@ -29,7 +29,7 @@ const usuario = [
 const organizando = ( usuario) =>{
     const resultado = usuario.sort((a,b)=>{
         return a.id - b.id
-    })
+    }) 
     console.log(resultado)
 }
 

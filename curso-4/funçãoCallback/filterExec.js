@@ -23,7 +23,7 @@ const professores = [
 
 const separando = (professor) =>{
     const resultadoBack = professor.filter((separou)=>{
-       return separou = separou.stack === "backend" 
+       return separou = separou.stack ===  "backend"
     })
     console.log(resultadoBack)
     const resultadoFront = professor.filter((separou)=>{
