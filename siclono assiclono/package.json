@@ -1,0 +1,17 @@
+{
+  "name": "siclono-assiclono",
+  "version": "1.0.0",
+  "main": "assiclono.js",
+  "scripts": {
+    "nodemon": "nodemon ./explicação3.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^4.21.2",
+    "nodemon": "^3.1.9",
+    "utils-playground": "^1.3.1"
+  }
+}
